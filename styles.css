@@ -9,3 +9,9 @@
 @media print{.sidebar,.topbar,footer,.filters,button{display:none!important}.layout{display:block!important}.app-body{margin:0!important}main{padding:0}.card,.task-card{break-inside:avoid}body{background:white}}
 
 @media(max-width:640px){.sidebar{top:62px;height:calc(100dvh - 62px)}.layout:not(.collapsed) .app-body{margin-left:0;min-width:0}.layout:not(.collapsed){overflow:visible}.topbar{z-index:40}}
+.edit-plan form,.edit-plan label,#item-form label,#report-form label{display:flex;flex-direction:column;gap:7px}
+.edit-plan form,#item-form,#report-form{gap:13px}
+.edit-plan,.report-guide,.report-card{margin-bottom:18px}
+.report-text{white-space:pre-wrap;overflow-wrap:anywhere;margin:10px 0}
+.report-text strong{color:var(--text)}
+#modal .form-row label{min-width:0}
